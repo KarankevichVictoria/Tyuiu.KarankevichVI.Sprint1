@@ -10,7 +10,8 @@ namespace Tyuiu.KarankevichVI.Sprint1.Task3.V10.Lib
             int rub = (int)number;
             double kop = Math.Round((number - rub) * 100);
 
-            return number + " руб. — это " + rub + " руб. " + kop + " коп.";
+            string numStr = Convert.ToString(number).Replace(',', '.');
+            return numStr + " руб. - это " + rub + " руб. " + kop + " коп.";
         }
     }
 }
